@@ -105,3 +105,31 @@ const fizzBuzz = (n) => {
 fizzBuzz(15);
 
 //Exercice 19 : Tu as 0 € et tu mets de côté parMois euros chaque mois. Avec une boucle while, renvoie le nombre de mois nécessaires pour atteindre l'objectif
+
+const nombreDeMois = (objectif, parMois) => {
+  let argents = 0;
+  let mois = 0;
+
+  while (argents < objectif) {
+    argents += parMois;
+    mois += 1;
+  }
+  return mois;
+};
+
+console.log(nombreDeMois(100, 25));
+console.log(nombreDeMois(100, 30));
+console.log(nombreDeMois(0, 10));
+
+//Exercice 20 : Renvoie la somme des chiffres d'un nombre positif, sans le transformer en texte. Outils : % 10 et Math.floor.
+
+const sommeChiffres = (n) => {
+  let somme = 0;
+  while (n > 0) {
+    somme += n % 10;
+    n = Math.floor(n/10);
+  }
+  return somme;
+};
+
+console.log(sommeChiffres(123));
